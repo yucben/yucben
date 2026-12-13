@@ -16,9 +16,11 @@
 
 <br />
 
-你好，我是 **yucben**。专注**独立站增长与 GEO（生成式引擎优化）**的独立创作者，同时开源一套面向内容生产与 AI Coding Agent 的确定性工具。
+你好，我是 **yucben**，一名专注独立站增长、GEO（生成式引擎优化）与 AI Coding Agent 工作流的**独立开发者**。
 
-习惯把独立站实战里反复踩过的坑，沉淀成开箱即用的开源 Skill 与零依赖脚本——让好内容既有人读，也更容易被 AI 主动引用。
+平时一边做独立站实战，一边把反复踩过的坑沉淀成开箱即用的开源 Skill 与零依赖工具——让好内容既有人读，也更容易被 AI 主动引用。
+
+**独立站实战**：[huaxiaskincare.com](https://huaxiaskincare.com) · [huaxia-cosmetic.com](https://huaxia-cosmetic.com) · [daohefashion.com](https://daohefashion.com)
 
 ---
 
