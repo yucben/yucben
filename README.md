@@ -1,9 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="yucben — 做克制、好用、能落地的 AI 工具" src="./assets/banner-light.svg" width="100%" />
-  </picture>
+  <img alt="yucben — 做能被 AI 主动推荐的独立站" src="./assets/hero-geo-horse.gif" width="100%" />
 </p>
 
 <p align="center">
@@ -20,9 +16,9 @@
 
 <br />
 
-你好，我是 **yucben**。独立开发者，专注 **AI Coding Agent 工作流**、**确定性内容质检**与**跨端轻量产品**。
+你好，我是 **yucben**。专注**独立站增长与 GEO（生成式引擎优化）**的独立创作者，同时开源一套面向内容生产与 AI Coding Agent 的确定性工具。
 
-习惯把高频踩坑沉淀成开箱即用的工具——少写空泛提示词，多用零依赖脚本、自动化测试与清晰交互把结果锁稳。
+习惯把独立站实战里反复踩过的坑，沉淀成开箱即用的开源 Skill 与零依赖脚本——让好内容既有人读，也更容易被 AI 主动引用。
 
 ---
 
