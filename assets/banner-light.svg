@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBFBFD"/>
+      <stop offset="55%" stop-color="#F5F5F7"/>
+      <stop offset="100%" stop-color="#EEF2F9"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 68) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#0071E3" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0071E3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 290) rotate(-18) scale(340 180)">
+      <stop offset="0%" stop-color="#5856D6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#5856D6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="318" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="1198" height="318" rx="24" fill="url(#bg-light)"/>
+    <rect x="1" y="1" width="1198" height="318" rx="24" fill="url(#glow-blue)"/>
+    <rect x="1" y="1" width="1198" height="318" rx="24" fill="url(#glow-indigo)"/>
+
+    <!-- Subtle top highlight hairline -->
+    <line x1="25" y1="2" x2="1175" y2="2" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.5"/>
+
+    <!-- Minimal geometric glass rings on right -->
+    <circle cx="1012" cy="160" r="118" stroke="#1D1D1F" stroke-opacity="0.05" stroke-width="1"/>
+    <circle cx="1012" cy="160" r="78" stroke="#0071E3" stroke-opacity="0.12" stroke-width="1"/>
+    <circle cx="1012" cy="160" r="38" fill="#FFFFFF" fill-opacity="0.68" stroke="#D2D2D7" stroke-opacity="0.7" stroke-width="1"/>
+    <circle cx="1012" cy="160" r="6" fill="#0071E3"/>
+
+    <!-- Eyebrow pill -->
+    <rect x="64" y="54" width="232" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.88" stroke="#D2D2D7" stroke-width="1"/>
+    <circle cx="84" cy="69" r="4" fill="#34C759"/>
+    <text x="98" y="74" fill="#6E6E73" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.2">YUCBEN · INDEPENDENT</text>
+
+    <!-- Main headline -->
+    <text x="64" y="152" fill="#1D1D1F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8">做克制、好用、能落地的 AI 工具</text>
+
+    <!-- Subtitle -->
+    <text x="64" y="196" fill="#515154" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="19" font-weight="400">Agent Skills · 确定性内容门禁 · 跨端原生应用</text>
+
+    <!-- Minimal tag pills -->
+    <g transform="translate(64, 232)">
+      <rect x="0" y="0" width="92" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.9" stroke="#D2D2D7" stroke-width="1"/>
+      <text x="46" y="21" text-anchor="middle" fill="#1D1D1F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13.5" font-weight="500">Python</text>
+
+      <rect x="104" y="0" width="114" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.9" stroke="#D2D2D7" stroke-width="1"/>
+      <text x="161" y="21" text-anchor="middle" fill="#1D1D1F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13.5" font-weight="500">TypeScript</text>
+
+      <rect x="230" y="0" width="84" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.9" stroke="#D2D2D7" stroke-width="1"/>
+      <text x="272" y="21" text-anchor="middle" fill="#1D1D1F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13.5" font-weight="500">Kotlin</text>
+
+      <rect x="326" y="0" width="128" height="32" rx="16" fill="#0071E3" fill-opacity="0.09" stroke="#0071E3" stroke-opacity="0.22" stroke-width="1"/>
+      <text x="390" y="21" text-anchor="middle" fill="#0071E3" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13.5" font-weight="600">Agent Skills</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="24" stroke="#E5E5EA" stroke-width="1.2"/>
+</svg>
