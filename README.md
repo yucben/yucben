@@ -57,7 +57,7 @@
   </tr>
 </table>
 
-更多独立作品：[echo-learning](https://github.com/yucben/echo-learning)（四阶段英语精听训练） · [gemjobs](https://github.com/yucben/gemjobs)（以公司发现为核心的求职平台） · [job-radar](https://github.com/yucben/job-radar)（求职信息差筛选）
+更多独立作品：[Mora](https://github.com/yucben/mora)（英语精听与逐句听写） · [gemjobs](https://github.com/yucben/gemjobs)（以公司发现为核心的求职平台） · [job-radar](https://github.com/yucben/job-radar)（求职信息差筛选）
 
 ---
 
